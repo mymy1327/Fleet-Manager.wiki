@@ -16,20 +16,20 @@ The system follows a layered RESTful API architecture running on a Linux server 
 * Routes requests to the appropriate service handler
 * Returns standardized JSON responses and HTTP status codes
 
-3. **Service Layer**
+**3. Service Layer**
 
 * Contains the business logic of the application
 * Processes client requests
 * Applies validation, authorization, and data transformation rules
 * Coordinates data access through the database layer
 
-4. **Database Layer**
+**4. Database Layer**
 
 * Handles all communication with the MariaDB/MySQL database
 * Executes SQL queries using secure prepared statements
 * Returns structured data objects to the service layer
 
-5. Response Flow
+**5. Response Flow**
 
 * Database returns data to the service layer
 * Service layer formats the result
