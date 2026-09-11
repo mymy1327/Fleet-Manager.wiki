@@ -3,6 +3,8 @@
 
 Unlike traditional project models where requirements are fully defined at the beginning, Scrum accepts that customer needs, market conditions, and technical insights evolve over time. The framework allows teams to continuously reprioritize work and adjust project direction while maintaining a predictable delivery rhythm.
 
+Intro to Scrum in under 10 minutes: https://youtu.be/XU0llRltyFM
+
 ***
 # Scrum Philosophy
 Scrum is based on three pillars:
