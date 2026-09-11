@@ -39,24 +39,6 @@ The system follows a layered RESTful API architecture running on a Linux server 
 
 <img width="857" height="627" alt="rest" src="https://github.com/user-attachments/assets/143f548d-26b9-42d3-a19a-417d7d205bfd" />
 
-##Request flow example
+## Request flow example
 
-Browser (jQuery $.post)
-     │
-     ▼
-REST Request Handler (PHP)
-     │
-     ▼
-Service Layer (Business Logic)
-     │
-     ▼
-Database Layer (PDO/MySQL)
-     │
-     ▼
-MariaDB Database
-     │
-     ▼
-JSON Response
-     │
-     ▼
-Browser UI Update
+<img width="327" height="503" alt="request_flow" src="https://github.com/user-attachments/assets/c62c3b6e-81e1-4bb6-bff8-06a5e389e599" />
