@@ -1,5 +1,5 @@
 # Overview
-**Scrum **is an agile project management and product development framework designed to help teams deliver value incrementally through short, iterative work cycles called Sprints. Scrum emphasizes transparency, collaboration, continuous improvement, and the ability to adapt quickly to changing requirements.
+**Scrum** is an agile project management and product development framework designed to help teams deliver value incrementally through short, iterative work cycles called Sprints. Scrum emphasizes transparency, collaboration, continuous improvement, and the ability to adapt quickly to changing requirements.
 
 Unlike traditional project models where requirements are fully defined at the beginning, Scrum accepts that customer needs, market conditions, and technical insights evolve over time. The framework allows teams to continuously reprioritize work and adjust project direction while maintaining a predictable delivery rhythm.
 
