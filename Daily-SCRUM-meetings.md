@@ -4,14 +4,14 @@
 * Whiskey - Worked on API - Will continue working on API
 * My - Completed inspection view form - Will connect to API and save information
 * Jan - Working on Vehicle display and QR Code
-* Artu - Worked on CSS and admin dashboard - Will continue working on it
+* Arttu - Worked on CSS and admin dashboard - Will continue working on it
 
 ## 16. 09. 2026
 * Lukas - Working on User manager
 * Whiskey - Worked on API - Will continue working on API
 * My - Conecting with API
 * Jan - Working on Vehicle display
-* Artu - Working on CSS
+* Arttu - Working on CSS
 
 
 ## 17. 09. 2026
@@ -23,4 +23,11 @@
 * Whiskey - API
 * My - Fixing responsivnes in CSS + return form
 * Jan - Start making JS for Vehicle Details
-* Artu - Will do any CSS file
+* Arttu - Will do any CSS file
+
+## 21. 09. 2026
+* Lukas - Working on error pages
+* Whiskey - API (PUT and PATCH)
+* My - Done submit function - Will do submit to DB
+* Jan - Vehicle details HTML part
+* Arttu - Will do any CSS file
