@@ -31,3 +31,10 @@
 * My - Done submit function - Will do submit to DB
 * Jan - Vehicle details HTML part
 * Arttu - Will do any CSS file
+
+## 22. 09. 2026
+* Lukas - Remember me feature - User dashboard HTML + JS
+* Whiskey - API (PUT and PATCH)
+* My - Created Add vehicle dialog - Will integrate it + test camera
+* Jan - Vehicle dashboard JS
+* Arttu - Vehicle dashboard CSS
