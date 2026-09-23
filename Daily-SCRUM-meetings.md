@@ -13,7 +13,6 @@
 * Jan - Working on Vehicle display
 * Arttu - Working on CSS
 
-
 ## 17. 09. 2026
 * Presentation Day
 * New Sprint start + Sprint planning
@@ -38,3 +37,10 @@
 * My - Created Add vehicle dialog - Will integrate it + test camera
 * Jan - Vehicle dashboard JS
 * Arttu - Vehicle dashboard CSS
+
+## 23. 09. 2026
+* Lukas - User dashboard done - Fix login + implement login everywhere
+* Whiskey - Completed API + Lazy CRON for reseting vehicles - Waiting for job
+* My - Assign checkist to vehicle management + edit the checklist + switch to Bootstrap
+* Jan - Help Arttu + Waiting for job - Organize files and folders
+* Arttu - Working on CSS
