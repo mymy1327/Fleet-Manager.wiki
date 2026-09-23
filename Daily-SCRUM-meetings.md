@@ -40,7 +40,7 @@
 
 ## 23. 09. 2026
 * Lukas - User dashboard done - Fix login + implement login everywhere
-* Whiskey - Completed API + Lazy CRON for reseting vehicles - Waiting for job
+* Whiskey - Completed API + Lazy CRON for reseting vehicles - Adding API ORDER BY and LIMIT
 * My - Assign checkist to vehicle management + edit the checklist + switch to Bootstrap
 * Jan - Help Arttu + Waiting for job - Organize files and folders
 * Arttu - Working on CSS
