@@ -44,3 +44,10 @@
 * My - Assign checkist to vehicle management + edit the checklist + switch to Bootstrap
 * Jan - Help Arttu + Waiting for job - Organize files and folders
 * Arttu - Working on CSS
+
+## 24. 09. 2026
+* Lukas - Fixed login - Will finish implementing login everywhere + folder structure + limit and order dashboard because of API change
+* Whiskey - Force delete in API
+* My - Done inspection view + done problem cards + done report charts - Will polish all of these things
+* Jan - QR Code enlargement + force deletion
+* Arttu - Working on CSS
