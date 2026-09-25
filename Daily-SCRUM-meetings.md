@@ -51,3 +51,7 @@
 * My - Done inspection view + done problem cards + done report charts - Will polish all of these things
 * Jan - QR Code enlargement + force deletion
 * Arttu - Working on CSS
+
+## 25. 09. 2026
+* Presentation day
+* Testing of app and polishing
